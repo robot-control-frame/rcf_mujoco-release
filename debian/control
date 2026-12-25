@@ -1,0 +1,12 @@
+Source: ros-jazzy-rcf-mujoco-demo
+Section: misc
+Priority: optional
+Maintainer: "Liao Lunjia" <liaolunjia@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-controller-interface, ros-jazzy-pluginlib, ros-jazzy-rcf-hardware-interface, ros-jazzy-rclcpp, ros-jazzy-rclcpp-lifecycle, ros-jazzy-ros-workspace
+Homepage: https://github.com/robot-control-frame/rcf_mujoco
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-rcf-mujoco-demo
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-controller-interface, ros-jazzy-controller-manager, ros-jazzy-joint-state-broadcaster, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rcf-hardware-interface, ros-jazzy-rcf-mujoco, ros-jazzy-rcf-mujoco-hardware, ros-jazzy-rclcpp, ros-jazzy-rclcpp-lifecycle, ros-jazzy-robot-state-publisher, ros-jazzy-xacro, ros-jazzy-ros-workspace
+Description: Self-contained MuJoCo demo for the rcf_mujoco and rcf_mujoco_hardware packages: a two-joint arm simulated in MuJoCo, controlled by the rcf_mujoco plugin, visualized with robot_state_publisher.
