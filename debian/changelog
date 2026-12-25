@@ -1,0 +1,8 @@
+ros-jazzy-rcf-mujoco (0.0.1-1noble) noble; urgency=high
+
+  * 首个公开发布版本：MuJoCo 仿真用的 controller_manager 可执行文件
+  * Contributors: 廖伦稼
+
+ -- "廖伦稼" <liaolunjia@gmail.com>  Thu, 03 Dec 2026 00:00:00 -0000
+
+
